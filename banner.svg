@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Sultan Al-Qahtani, networking student">
+<rect x="1" y="1" width="1198" height="298" rx="10" fill="#ffffff" stroke="#d5dbe1" stroke-width="2"/>
+<text x="56" y="142" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="60" font-weight="700" text-anchor="start" fill="#14202b" xml:space="preserve">Sultan Al-Qahtani</text>
+<text x="58" y="190" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="27" font-weight="400" text-anchor="start" fill="#51606e" xml:space="preserve">Networking student, preparing for the CCNA</text>
+<rect x="690" y="50" width="460" height="200" rx="10" fill="#14202b"/>
+<text x="716" y="94" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" xml:space="preserve"><tspan fill="#6ee7a0">Router&gt;</tspan><tspan fill="#e8eef3"> enable</tspan></text>
+<text x="716" y="135" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" xml:space="preserve"><tspan fill="#6ee7a0">Router#</tspan><tspan fill="#e8eef3"> configure terminal</tspan></text>
+<text x="716" y="176" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" xml:space="preserve"><tspan fill="#6ee7a0">Router(config)#</tspan><tspan fill="#e8eef3"> hostname Sultan</tspan></text>
+<text x="716" y="217" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" xml:space="preserve"><tspan fill="#6ee7a0">Sultan(config)#</tspan><tspan fill="#e8eef3"> </tspan></text>
+<rect x="926" y="198" width="12" height="24" fill="#e8eef3"/>
+</svg>
